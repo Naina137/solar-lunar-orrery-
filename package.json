@@ -1,0 +1,20 @@
+{
+  "name": "solar-lunar-orrery",
+  "version": "1.0.0",
+  "description": "Interactive 3D Solar-Lunar Celestial Orrery and Eclipse Simulator with accurate orbital inclination and axial tilt",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "threejs",
+    "astronomy",
+    "orrery",
+    "solar-eclipse",
+    "lunar-eclipse",
+    "moon-phases",
+    "celestial-mechanics"
+  ],
+  "author": "",
+  "license": "MIT"
+}
