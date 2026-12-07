@@ -1,8 +1,13 @@
 {
   "name": "solar-lunar-orrery",
-  "version": "1.0.0",
-  "description": "Interactive 3D Solar-Lunar Celestial Orrery and Eclipse Simulator with accurate orbital inclination and axial tilt",
+  "version": "2.0.0",
+  "description": "Interactive 3D Solar System, Lunar Dynamics, Direction Radar & Motion-Synced Spatial Audio Simulator",
   "main": "server.js",
+  "homepage": "https://solar-lunar-orrery-u2sq.onrender.com/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Naina137/solar-lunar-orrery-.git"
+  },
   "scripts": {
     "start": "node server.js",
     "build": "node build-dist.js",
@@ -10,13 +15,16 @@
   },
   "keywords": [
     "threejs",
+    "webgl",
     "astronomy",
     "orrery",
+    "solar-system",
     "solar-eclipse",
     "lunar-eclipse",
     "moon-phases",
+    "web-audio-api",
     "celestial-mechanics"
   ],
-  "author": "",
+  "author": "Naina Kumari <nainaguptaias407@gmail.com>",
   "license": "MIT"
 }
