@@ -4,7 +4,9 @@
   "description": "Interactive 3D Solar-Lunar Celestial Orrery and Eclipse Simulator with accurate orbital inclination and axial tilt",
   "main": "server.js",
   "scripts": {
-    "start": "node server.js"
+    "start": "node server.js",
+    "build": "node build-dist.js",
+    "postinstall": "node build-dist.js"
   },
   "keywords": [
     "threejs",

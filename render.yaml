@@ -2,4 +2,5 @@ services:
   - type: web
     name: solar-lunar-orrery
     runtime: static
-    staticPublishPath: .
+    buildCommand: node build-dist.js
+    staticPublishPath: dist
